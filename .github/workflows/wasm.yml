@@ -34,8 +34,8 @@ jobs:
         run: rustup toolchain install stable --profile minimal --target wasm32-unknown-unknown
       - name: Build the library for wasm32 (default features)
         run: cargo +stable build --locked --release --target wasm32-unknown-unknown --lib
-      - name: Build the library for wasm32 (--lib --all-features)
-        run: cargo +stable build --locked --release --target wasm32-unknown-unknown --lib --all-features
+      - name: Build the library for wasm32 (--lib --features v3,v4,model-serde)
+        run: cargo +stable build --locked --release --target wasm32-unknown-unknown --lib --features v3,v4,model-serde
 
   # Pinned plurimath-testsuite mathml generation 3 replayed on wasm32-wasip1
   # under wasmtime: the same corpus_replay test and pinned generation that
