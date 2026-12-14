@@ -50,12 +50,12 @@ jobs:
         run: cargo +${{ matrix.rust }} fmt --all -- --check
       - name: cargo test --locked --all-targets
         run: cargo +${{ matrix.rust }} test --locked --all-targets
-      - name: cargo test --locked --all-features --all-targets
+      - name: cargo test --locked --features v3,v4,model-serde --all-targets
         # The generated v3 and v4 models are very large; compiling the library and its
         # test build in parallel exhausted runner memory on the oldest toolchain.
         env:
           CARGO_BUILD_JOBS: 1
-        run: cargo +${{ matrix.rust }} test --locked --all-features --all-targets
+        run: cargo +${{ matrix.rust }} test --locked --features v3,v4,model-serde --all-targets
       - name: cargo test --locked --manifest-path native/Cargo.toml --all-targets
         run: cargo +${{ matrix.rust }} test --locked --manifest-path native/Cargo.toml --all-targets
 
@@ -88,3 +88,41 @@ jobs:
           name: corpus-report-${{ matrix.os }}-${{ matrix.rust }}
           path: target/corpus-report.json
           if-no-files-found: ignore
+
+  bindings:
+    # The magnus (Ruby) and PyO3 (Python) binding modules: each host compile
+    # is checked so a host API drift fails here, and the shared transport is
+    # exercised by unit tests (the python leg links the interpreter for the
+    # test run; the ruby leg compiles the magnus tier, whose runtime is
+    # exercised by the mml gem's CI).
+    name: bindings (${{ matrix.host }})
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - host: ruby
+          - host: python
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: ruby/setup-ruby@v1
+        if: matrix.host == 'ruby'
+        with:
+          ruby-version: '3.4'
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        if: matrix.host == 'python'
+        with:
+          python-version: '3.12'
+      - name: Compile check the magnus binding
+        if: matrix.host == 'ruby'
+        run: cargo check --locked --features ruby,v4
+      - name: Compile check the PyO3 extension build
+        if: matrix.host == 'python'
+        run: cargo check --locked --features python-extension,v4
+      - name: Test the shared transport
+        if: matrix.host == 'python'
+        run: cargo test --locked --features python,v4 --lib

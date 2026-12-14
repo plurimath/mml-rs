@@ -13,6 +13,21 @@ default = ["v3"]
 v3 = []
 v4 = []
 model-serde = []
+# Magnus bindings for the MRI extension tier: `Mml::Native` carries the
+# transport queries and the parse-and-serialize round trips.
+ruby = ["dep:magnus"]
+# PyO3 bindings for the CPython extension (mml-python's native crate).
+python = ["dep:pyo3"]
+python-extension = ["python", "pyo3/extension-module"]
+
+[dependencies.magnus]
+version = "0.9"
+optional = true
+
+[dependencies.pyo3]
+version = "0.29"
+optional = true
+features = ["macros"]
 
 [dependencies]
 lutaml-rs = { version = "=0.1.0", git = "https://github.com/lutaml/lutaml-rs", rev = "1f826b7dd0ba1545479df8a4ba715d67e2985b32", default-features = false, features = ["xml"] }
