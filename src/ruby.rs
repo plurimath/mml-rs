@@ -29,6 +29,7 @@ fn v3_round_trip(input: RString) -> Result<String, Error> {
     round_trip(3, input)
 }
 
+#[cfg(feature = "v4")]
 fn v4_round_trip(input: RString) -> Result<String, Error> {
     round_trip(4, input)
 }
@@ -40,6 +41,7 @@ pub fn init(ruby: &Ruby) -> Result<(), Error> {
     native.define_module_function("abi_version", function!(abi_version, 0))?;
     native.define_module_function("engine_version", function!(engine_version, 0))?;
     native.define_module_function("v3_round_trip", function!(v3_round_trip, 1))?;
+    #[cfg(feature = "v4")]
     native.define_module_function("v4_round_trip", function!(v4_round_trip, 1))?;
     Ok(())
 }

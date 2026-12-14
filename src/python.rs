@@ -19,6 +19,7 @@ fn v3_round_trip(input: &str) -> PyResult<String> {
     crate::transport::round_trip(3, input).map_err(PyValueError::new_err)
 }
 
+#[cfg(feature = "v4")]
 #[pyfunction]
 fn v4_round_trip(input: &str) -> PyResult<String> {
     crate::transport::round_trip(4, input).map_err(PyValueError::new_err)
@@ -29,6 +30,7 @@ pub fn init(module: &Bound<'_, PyModule>) -> PyResult<()> {
     module.add_wrapped(wrap_pyfunction!(abi_version))?;
     module.add_wrapped(wrap_pyfunction!(engine_version))?;
     module.add_wrapped(wrap_pyfunction!(v3_round_trip))?;
+    #[cfg(feature = "v4")]
     module.add_wrapped(wrap_pyfunction!(v4_round_trip))?;
     Ok(())
 }

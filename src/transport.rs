@@ -29,6 +29,7 @@ fn round_trip_inline(version: u32, xml: &str) -> Result<String, String> {
         3 => crate::v3::from_xml(xml.as_bytes())
             .and_then(|math| crate::v3::to_xml(&math))
             .map_err(|e| e.to_string()),
+        #[cfg(feature = "v4")]
         4 => crate::v4::from_xml(xml.as_bytes())
             .and_then(|math| crate::v4::to_xml(&math))
             .map_err(|e| e.to_string()),
