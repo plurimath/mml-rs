@@ -13,10 +13,10 @@ v3 = ["mml-rs/v3"]
 v4 = ["mml-rs/v4"]
 
 [dependencies]
-serde = { version = "=1.0.219" }
+serde = { version = "1.0" }
 mml-rs = { path = "..", default-features = false }
-lutaml-rs = { version = "=0.1.0", git = "https://github.com/lutaml/lutaml-rs", rev = "1f826b7dd0ba1545479df8a4ba715d67e2985b32", default-features = false, features = ["xml"] }
-serde_json = { version = "=1.0.140", features = ["arbitrary_precision", "preserve_order"] }
+lutaml-rs = { version = "=0.1.0", git = "https://github.com/lutaml/lutaml-rs", rev = "c1e08b454c0fca6ea094cce5169d2cd735cd643b", default-features = false, features = ["xml"] }
+serde_json = { version = "1.0", features = ["arbitrary_precision", "preserve_order"] }
 
 [workspace]
 
