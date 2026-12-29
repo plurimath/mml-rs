@@ -21,7 +21,7 @@ python = ["dep:pyo3"]
 python-extension = ["python", "pyo3/extension-module"]
 
 [dependencies.magnus]
-version = "0.9"
+version = "0.9.5"
 optional = true
 
 [dependencies.pyo3]
