@@ -96,3 +96,55 @@ fn native_mathml_v4_trees() {
         _ => panic!("unknown source fixture model: {model}"),
     });
 }
+
+#[cfg(feature = "v3")]
+#[test]
+fn native_mathml_v3_mi_edge_attributes() {
+    use mml_rs::v3::{models::Presence, xml_codecs};
+    let input =
+        "<mi xmlns=\"http://www.w3.org/1998/Math/MathML\" lspace=\"0.1em\" rspace=\"0.2em\">x</mi>";
+    let mi = xml_codecs::read_Mml_V3_Mi_xml(input.as_bytes()).unwrap();
+    assert!(matches!(&mi.lspace, Presence::Value(value) if value == "0.1em"));
+    assert!(matches!(&mi.rspace, Presence::Value(value) if value == "0.2em"));
+    let output = xml_codecs::write_Mml_V3_Mi_xml(&mi).unwrap();
+    assert_eq!(xml_tree(&output), xml_tree(input));
+}
+
+#[cfg(feature = "v4")]
+#[test]
+fn native_mathml_v4_mi_edge_attributes() {
+    use mml_rs::v4::{models::Presence, xml_codecs};
+    let input =
+        "<mi xmlns=\"http://www.w3.org/1998/Math/MathML\" lspace=\"0.1em\" rspace=\"0.2em\">x</mi>";
+    let mi = xml_codecs::read_Mml_V4_Mi_xml(input.as_bytes()).unwrap();
+    assert!(matches!(&mi.lspace, Presence::Value(value) if value == "0.1em"));
+    assert!(matches!(&mi.rspace, Presence::Value(value) if value == "0.2em"));
+    let output = xml_codecs::write_Mml_V4_Mi_xml(&mi).unwrap();
+    assert_eq!(xml_tree(&output), xml_tree(input));
+}
+
+#[cfg(feature = "v4")]
+#[test]
+fn native_mathml_v4_mrow_mathvariant() {
+    use mml_rs::v4::{from_xml, models::Presence, to_xml, xml_codecs};
+    let input = "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow mathvariant=\"script\"><mi>R</mi><mi>N</mi></mrow></math>";
+    let math = from_xml(input.as_bytes()).unwrap();
+    let output = to_xml(&math).unwrap();
+    assert_eq!(xml_tree(&output), xml_tree(input));
+    match &math.mrow_value {
+        Presence::Value(rows) => {
+            let row = rows.first().unwrap();
+            assert!(
+                matches!(&row.mathvariant, Presence::Value(value) if value == "script"),
+                "mrow mathvariant was lost"
+            );
+        }
+        other => panic!("expected mrow_value, got {other:?}"),
+    }
+
+    let row_input = "<mrow xmlns=\"http://www.w3.org/1998/Math/MathML\" mathvariant=\"script\"><mi>R</mi><mi>N</mi></mrow>";
+    let row = xml_codecs::read_Mml_V4_Mrow_xml(row_input.as_bytes()).unwrap();
+    assert!(matches!(&row.mathvariant, Presence::Value(value) if value == "script"));
+    let row_output = xml_codecs::write_Mml_V4_Mrow_xml(&row).unwrap();
+    assert_eq!(xml_tree(&row_output), xml_tree(row_input));
+}

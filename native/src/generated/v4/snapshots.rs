@@ -26358,7 +26358,7 @@ fn __lml_snapshot_Mml_V4_Mglyph_28(model: &Mml_V4_Mglyph, data: &mut Map<String,
  Ok(())
 }
 impl Snapshot for Mml_V4_Mi { fn snapshot(&self) -> Result<Value, serde_json::Error> { let mut data = Map::new();
- const FIELDS: &[fn(&Mml_V4_Mi, &mut Map<String, Value>) -> Result<(), serde_json::Error>] = &[__lml_snapshot_Mml_V4_Mi_0, __lml_snapshot_Mml_V4_Mi_1, __lml_snapshot_Mml_V4_Mi_2, __lml_snapshot_Mml_V4_Mi_3, __lml_snapshot_Mml_V4_Mi_4, __lml_snapshot_Mml_V4_Mi_5, __lml_snapshot_Mml_V4_Mi_6, __lml_snapshot_Mml_V4_Mi_7, __lml_snapshot_Mml_V4_Mi_8, __lml_snapshot_Mml_V4_Mi_9, __lml_snapshot_Mml_V4_Mi_10, __lml_snapshot_Mml_V4_Mi_11, __lml_snapshot_Mml_V4_Mi_12, __lml_snapshot_Mml_V4_Mi_13, __lml_snapshot_Mml_V4_Mi_14, __lml_snapshot_Mml_V4_Mi_15, __lml_snapshot_Mml_V4_Mi_16, __lml_snapshot_Mml_V4_Mi_17, __lml_snapshot_Mml_V4_Mi_18, __lml_snapshot_Mml_V4_Mi_19, __lml_snapshot_Mml_V4_Mi_20, __lml_snapshot_Mml_V4_Mi_21, __lml_snapshot_Mml_V4_Mi_22, __lml_snapshot_Mml_V4_Mi_23, __lml_snapshot_Mml_V4_Mi_24, __lml_snapshot_Mml_V4_Mi_25, __lml_snapshot_Mml_V4_Mi_26];
+ const FIELDS: &[fn(&Mml_V4_Mi, &mut Map<String, Value>) -> Result<(), serde_json::Error>] = &[__lml_snapshot_Mml_V4_Mi_0, __lml_snapshot_Mml_V4_Mi_1, __lml_snapshot_Mml_V4_Mi_2, __lml_snapshot_Mml_V4_Mi_3, __lml_snapshot_Mml_V4_Mi_4, __lml_snapshot_Mml_V4_Mi_5, __lml_snapshot_Mml_V4_Mi_6, __lml_snapshot_Mml_V4_Mi_7, __lml_snapshot_Mml_V4_Mi_8, __lml_snapshot_Mml_V4_Mi_9, __lml_snapshot_Mml_V4_Mi_10, __lml_snapshot_Mml_V4_Mi_11, __lml_snapshot_Mml_V4_Mi_12, __lml_snapshot_Mml_V4_Mi_13, __lml_snapshot_Mml_V4_Mi_14, __lml_snapshot_Mml_V4_Mi_15, __lml_snapshot_Mml_V4_Mi_16, __lml_snapshot_Mml_V4_Mi_17, __lml_snapshot_Mml_V4_Mi_18, __lml_snapshot_Mml_V4_Mi_19, __lml_snapshot_Mml_V4_Mi_20, __lml_snapshot_Mml_V4_Mi_21, __lml_snapshot_Mml_V4_Mi_22, __lml_snapshot_Mml_V4_Mi_23, __lml_snapshot_Mml_V4_Mi_24, __lml_snapshot_Mml_V4_Mi_25, __lml_snapshot_Mml_V4_Mi_26, __lml_snapshot_Mml_V4_Mi_27, __lml_snapshot_Mml_V4_Mi_28];
  for field in FIELDS { field(self, &mut data)?; }
 match &self.__lml_content { Presence::Absent => {}, Presence::Null => { data.insert("__lml_content".into(), Value::Null); }, Presence::Value(value) => { data.insert("__lml_content".into(), serde_json::to_value(value)?); } }
 Ok(Value::Object(data)) } }
@@ -26389,111 +26389,121 @@ fn __lml_snapshot_Mml_V4_Mi_4(model: &Mml_V4_Mi, data: &mut Map<String, Value>) 
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_5(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.mglyph_value { Presence::Absent => {}, Presence::Null => { data.insert("mglyph_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("mglyph_value".into(), Snapshot::snapshot(value)?); } }
+ match &model.lspace { Presence::Absent => {}, Presence::Null => { data.insert("lspace".into(), Value::Null); }, Presence::Value(value) => { data.insert("lspace".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_6(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.malignmark_value { Presence::Absent => {}, Presence::Null => { data.insert("malignmark_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("malignmark_value".into(), Snapshot::snapshot(value)?); } }
+ match &model.rspace { Presence::Absent => {}, Presence::Null => { data.insert("rspace".into(), Value::Null); }, Presence::Value(value) => { data.insert("rspace".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_7(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.lang { Presence::Absent => {}, Presence::Null => { data.insert("lang".into(), Value::Null); }, Presence::Value(value) => { data.insert("lang".into(), serde_json::to_value(value)?); } }
+ match &model.mglyph_value { Presence::Absent => {}, Presence::Null => { data.insert("mglyph_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("mglyph_value".into(), Snapshot::snapshot(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_8(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.dir { Presence::Absent => {}, Presence::Null => { data.insert("dir".into(), Value::Null); }, Presence::Value(value) => { data.insert("dir".into(), serde_json::to_value(value)?); } }
+ match &model.malignmark_value { Presence::Absent => {}, Presence::Null => { data.insert("malignmark_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("malignmark_value".into(), Snapshot::snapshot(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_9(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.id { Presence::Absent => {}, Presence::Null => { data.insert("id".into(), Value::Null); }, Presence::Value(value) => { data.insert("id".into(), serde_json::to_value(value)?); } }
+ match &model.lang { Presence::Absent => {}, Presence::Null => { data.insert("lang".into(), Value::Null); }, Presence::Value(value) => { data.insert("lang".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_10(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.xref { Presence::Absent => {}, Presence::Null => { data.insert("xref".into(), Value::Null); }, Presence::Value(value) => { data.insert("xref".into(), serde_json::to_value(value)?); } }
+ match &model.dir { Presence::Absent => {}, Presence::Null => { data.insert("dir".into(), Value::Null); }, Presence::Value(value) => { data.insert("dir".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_11(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.class_attr { Presence::Absent => {}, Presence::Null => { data.insert("class_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("class_attr".into(), serde_json::to_value(value)?); } }
+ match &model.id { Presence::Absent => {}, Presence::Null => { data.insert("id".into(), Value::Null); }, Presence::Value(value) => { data.insert("id".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_12(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.style_attr { Presence::Absent => {}, Presence::Null => { data.insert("style_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("style_attr".into(), serde_json::to_value(value)?); } }
+ match &model.xref { Presence::Absent => {}, Presence::Null => { data.insert("xref".into(), Value::Null); }, Presence::Value(value) => { data.insert("xref".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_13(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.href { Presence::Absent => {}, Presence::Null => { data.insert("href".into(), Value::Null); }, Presence::Value(value) => { data.insert("href".into(), serde_json::to_value(value)?); } }
+ match &model.class_attr { Presence::Absent => {}, Presence::Null => { data.insert("class_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("class_attr".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_14(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.autofocus { Presence::Absent => {}, Presence::Null => { data.insert("autofocus".into(), Value::Null); }, Presence::Value(value) => { data.insert("autofocus".into(), serde_json::to_value(value)?); } }
+ match &model.style_attr { Presence::Absent => {}, Presence::Null => { data.insert("style_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("style_attr".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_15(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.nonce { Presence::Absent => {}, Presence::Null => { data.insert("nonce".into(), Value::Null); }, Presence::Value(value) => { data.insert("nonce".into(), serde_json::to_value(value)?); } }
+ match &model.href { Presence::Absent => {}, Presence::Null => { data.insert("href".into(), Value::Null); }, Presence::Value(value) => { data.insert("href".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_16(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.tabindex { Presence::Absent => {}, Presence::Null => { data.insert("tabindex".into(), Value::Null); }, Presence::Value(value) => { data.insert("tabindex".into(), serde_json::to_value(value)?); } }
+ match &model.autofocus { Presence::Absent => {}, Presence::Null => { data.insert("autofocus".into(), Value::Null); }, Presence::Value(value) => { data.insert("autofocus".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_17(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_label { Presence::Absent => {}, Presence::Null => { data.insert("aria_label".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_label".into(), serde_json::to_value(value)?); } }
+ match &model.nonce { Presence::Absent => {}, Presence::Null => { data.insert("nonce".into(), Value::Null); }, Presence::Value(value) => { data.insert("nonce".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_18(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_describedby { Presence::Absent => {}, Presence::Null => { data.insert("aria_describedby".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_describedby".into(), serde_json::to_value(value)?); } }
+ match &model.tabindex { Presence::Absent => {}, Presence::Null => { data.insert("tabindex".into(), Value::Null); }, Presence::Value(value) => { data.insert("tabindex".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_19(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_description { Presence::Absent => {}, Presence::Null => { data.insert("aria_description".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_description".into(), serde_json::to_value(value)?); } }
+ match &model.aria_label { Presence::Absent => {}, Presence::Null => { data.insert("aria_label".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_label".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_20(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_details { Presence::Absent => {}, Presence::Null => { data.insert("aria_details".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_details".into(), serde_json::to_value(value)?); } }
+ match &model.aria_describedby { Presence::Absent => {}, Presence::Null => { data.insert("aria_describedby".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_describedby".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_21(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.data_other { Presence::Absent => {}, Presence::Null => { data.insert("data_other".into(), Value::Null); }, Presence::Value(value) => { data.insert("data_other".into(), serde_json::to_value(value)?); } }
+ match &model.aria_description { Presence::Absent => {}, Presence::Null => { data.insert("aria_description".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_description".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_22(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.displaystyle { Presence::Absent => {}, Presence::Null => { data.insert("displaystyle".into(), Value::Null); }, Presence::Value(value) => { data.insert("displaystyle".into(), serde_json::to_value(value)?); } }
+ match &model.aria_details { Presence::Absent => {}, Presence::Null => { data.insert("aria_details".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_details".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_23(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.scriptlevel { Presence::Absent => {}, Presence::Null => { data.insert("scriptlevel".into(), Value::Null); }, Presence::Value(value) => { data.insert("scriptlevel".into(), serde_json::to_value(value)?); } }
+ match &model.data_other { Presence::Absent => {}, Presence::Null => { data.insert("data_other".into(), Value::Null); }, Presence::Value(value) => { data.insert("data_other".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_24(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.intent { Presence::Absent => {}, Presence::Null => { data.insert("intent".into(), Value::Null); }, Presence::Value(value) => { data.insert("intent".into(), serde_json::to_value(value)?); } }
+ match &model.displaystyle { Presence::Absent => {}, Presence::Null => { data.insert("displaystyle".into(), Value::Null); }, Presence::Value(value) => { data.insert("displaystyle".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_25(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.arg { Presence::Absent => {}, Presence::Null => { data.insert("arg".into(), Value::Null); }, Presence::Value(value) => { data.insert("arg".into(), serde_json::to_value(value)?); } }
+ match &model.scriptlevel { Presence::Absent => {}, Presence::Null => { data.insert("scriptlevel".into(), Value::Null); }, Presence::Value(value) => { data.insert("scriptlevel".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mi_26(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
+ match &model.intent { Presence::Absent => {}, Presence::Null => { data.insert("intent".into(), Value::Null); }, Presence::Value(value) => { data.insert("intent".into(), serde_json::to_value(value)?); } }
+ Ok(())
+}
+#[inline(never)]
+fn __lml_snapshot_Mml_V4_Mi_27(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
+ match &model.arg { Presence::Absent => {}, Presence::Null => { data.insert("arg".into(), Value::Null); }, Presence::Value(value) => { data.insert("arg".into(), serde_json::to_value(value)?); } }
+ Ok(())
+}
+#[inline(never)]
+fn __lml_snapshot_Mml_V4_Mi_28(model: &Mml_V4_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
  match &model.other_attributes { Presence::Absent => {}, Presence::Null => { data.insert("other_attributes".into(), Value::Null); }, Presence::Value(value) => { data.insert("other_attributes".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
@@ -33623,7 +33633,7 @@ fn __lml_snapshot_Mml_V4_Mroot_210(model: &Mml_V4_Mroot, data: &mut Map<String, 
  Ok(())
 }
 impl Snapshot for Mml_V4_Mrow { fn snapshot(&self) -> Result<Value, serde_json::Error> { let mut data = Map::new();
- const FIELDS: &[fn(&Mml_V4_Mrow, &mut Map<String, Value>) -> Result<(), serde_json::Error>] = &[__lml_snapshot_Mml_V4_Mrow_0, __lml_snapshot_Mml_V4_Mrow_1, __lml_snapshot_Mml_V4_Mrow_2, __lml_snapshot_Mml_V4_Mrow_3, __lml_snapshot_Mml_V4_Mrow_4, __lml_snapshot_Mml_V4_Mrow_5, __lml_snapshot_Mml_V4_Mrow_6, __lml_snapshot_Mml_V4_Mrow_7, __lml_snapshot_Mml_V4_Mrow_8, __lml_snapshot_Mml_V4_Mrow_9, __lml_snapshot_Mml_V4_Mrow_10, __lml_snapshot_Mml_V4_Mrow_11, __lml_snapshot_Mml_V4_Mrow_12, __lml_snapshot_Mml_V4_Mrow_13, __lml_snapshot_Mml_V4_Mrow_14, __lml_snapshot_Mml_V4_Mrow_15, __lml_snapshot_Mml_V4_Mrow_16, __lml_snapshot_Mml_V4_Mrow_17, __lml_snapshot_Mml_V4_Mrow_18, __lml_snapshot_Mml_V4_Mrow_19, __lml_snapshot_Mml_V4_Mrow_20, __lml_snapshot_Mml_V4_Mrow_21, __lml_snapshot_Mml_V4_Mrow_22, __lml_snapshot_Mml_V4_Mrow_23, __lml_snapshot_Mml_V4_Mrow_24, __lml_snapshot_Mml_V4_Mrow_25, __lml_snapshot_Mml_V4_Mrow_26, __lml_snapshot_Mml_V4_Mrow_27, __lml_snapshot_Mml_V4_Mrow_28, __lml_snapshot_Mml_V4_Mrow_29, __lml_snapshot_Mml_V4_Mrow_30, __lml_snapshot_Mml_V4_Mrow_31, __lml_snapshot_Mml_V4_Mrow_32, __lml_snapshot_Mml_V4_Mrow_33, __lml_snapshot_Mml_V4_Mrow_34, __lml_snapshot_Mml_V4_Mrow_35, __lml_snapshot_Mml_V4_Mrow_36, __lml_snapshot_Mml_V4_Mrow_37, __lml_snapshot_Mml_V4_Mrow_38, __lml_snapshot_Mml_V4_Mrow_39, __lml_snapshot_Mml_V4_Mrow_40, __lml_snapshot_Mml_V4_Mrow_41, __lml_snapshot_Mml_V4_Mrow_42, __lml_snapshot_Mml_V4_Mrow_43, __lml_snapshot_Mml_V4_Mrow_44, __lml_snapshot_Mml_V4_Mrow_45, __lml_snapshot_Mml_V4_Mrow_46, __lml_snapshot_Mml_V4_Mrow_47, __lml_snapshot_Mml_V4_Mrow_48, __lml_snapshot_Mml_V4_Mrow_49, __lml_snapshot_Mml_V4_Mrow_50, __lml_snapshot_Mml_V4_Mrow_51, __lml_snapshot_Mml_V4_Mrow_52, __lml_snapshot_Mml_V4_Mrow_53, __lml_snapshot_Mml_V4_Mrow_54, __lml_snapshot_Mml_V4_Mrow_55, __lml_snapshot_Mml_V4_Mrow_56, __lml_snapshot_Mml_V4_Mrow_57, __lml_snapshot_Mml_V4_Mrow_58, __lml_snapshot_Mml_V4_Mrow_59, __lml_snapshot_Mml_V4_Mrow_60, __lml_snapshot_Mml_V4_Mrow_61, __lml_snapshot_Mml_V4_Mrow_62, __lml_snapshot_Mml_V4_Mrow_63, __lml_snapshot_Mml_V4_Mrow_64, __lml_snapshot_Mml_V4_Mrow_65, __lml_snapshot_Mml_V4_Mrow_66, __lml_snapshot_Mml_V4_Mrow_67, __lml_snapshot_Mml_V4_Mrow_68, __lml_snapshot_Mml_V4_Mrow_69, __lml_snapshot_Mml_V4_Mrow_70, __lml_snapshot_Mml_V4_Mrow_71, __lml_snapshot_Mml_V4_Mrow_72, __lml_snapshot_Mml_V4_Mrow_73, __lml_snapshot_Mml_V4_Mrow_74, __lml_snapshot_Mml_V4_Mrow_75, __lml_snapshot_Mml_V4_Mrow_76, __lml_snapshot_Mml_V4_Mrow_77, __lml_snapshot_Mml_V4_Mrow_78, __lml_snapshot_Mml_V4_Mrow_79, __lml_snapshot_Mml_V4_Mrow_80, __lml_snapshot_Mml_V4_Mrow_81, __lml_snapshot_Mml_V4_Mrow_82, __lml_snapshot_Mml_V4_Mrow_83, __lml_snapshot_Mml_V4_Mrow_84, __lml_snapshot_Mml_V4_Mrow_85, __lml_snapshot_Mml_V4_Mrow_86, __lml_snapshot_Mml_V4_Mrow_87, __lml_snapshot_Mml_V4_Mrow_88, __lml_snapshot_Mml_V4_Mrow_89, __lml_snapshot_Mml_V4_Mrow_90, __lml_snapshot_Mml_V4_Mrow_91, __lml_snapshot_Mml_V4_Mrow_92, __lml_snapshot_Mml_V4_Mrow_93, __lml_snapshot_Mml_V4_Mrow_94, __lml_snapshot_Mml_V4_Mrow_95, __lml_snapshot_Mml_V4_Mrow_96, __lml_snapshot_Mml_V4_Mrow_97, __lml_snapshot_Mml_V4_Mrow_98, __lml_snapshot_Mml_V4_Mrow_99, __lml_snapshot_Mml_V4_Mrow_100, __lml_snapshot_Mml_V4_Mrow_101, __lml_snapshot_Mml_V4_Mrow_102, __lml_snapshot_Mml_V4_Mrow_103, __lml_snapshot_Mml_V4_Mrow_104, __lml_snapshot_Mml_V4_Mrow_105, __lml_snapshot_Mml_V4_Mrow_106, __lml_snapshot_Mml_V4_Mrow_107, __lml_snapshot_Mml_V4_Mrow_108, __lml_snapshot_Mml_V4_Mrow_109, __lml_snapshot_Mml_V4_Mrow_110, __lml_snapshot_Mml_V4_Mrow_111, __lml_snapshot_Mml_V4_Mrow_112, __lml_snapshot_Mml_V4_Mrow_113, __lml_snapshot_Mml_V4_Mrow_114, __lml_snapshot_Mml_V4_Mrow_115, __lml_snapshot_Mml_V4_Mrow_116, __lml_snapshot_Mml_V4_Mrow_117, __lml_snapshot_Mml_V4_Mrow_118, __lml_snapshot_Mml_V4_Mrow_119, __lml_snapshot_Mml_V4_Mrow_120, __lml_snapshot_Mml_V4_Mrow_121, __lml_snapshot_Mml_V4_Mrow_122, __lml_snapshot_Mml_V4_Mrow_123, __lml_snapshot_Mml_V4_Mrow_124, __lml_snapshot_Mml_V4_Mrow_125, __lml_snapshot_Mml_V4_Mrow_126, __lml_snapshot_Mml_V4_Mrow_127, __lml_snapshot_Mml_V4_Mrow_128, __lml_snapshot_Mml_V4_Mrow_129, __lml_snapshot_Mml_V4_Mrow_130, __lml_snapshot_Mml_V4_Mrow_131, __lml_snapshot_Mml_V4_Mrow_132, __lml_snapshot_Mml_V4_Mrow_133, __lml_snapshot_Mml_V4_Mrow_134, __lml_snapshot_Mml_V4_Mrow_135, __lml_snapshot_Mml_V4_Mrow_136, __lml_snapshot_Mml_V4_Mrow_137, __lml_snapshot_Mml_V4_Mrow_138, __lml_snapshot_Mml_V4_Mrow_139, __lml_snapshot_Mml_V4_Mrow_140, __lml_snapshot_Mml_V4_Mrow_141, __lml_snapshot_Mml_V4_Mrow_142, __lml_snapshot_Mml_V4_Mrow_143, __lml_snapshot_Mml_V4_Mrow_144, __lml_snapshot_Mml_V4_Mrow_145, __lml_snapshot_Mml_V4_Mrow_146, __lml_snapshot_Mml_V4_Mrow_147, __lml_snapshot_Mml_V4_Mrow_148, __lml_snapshot_Mml_V4_Mrow_149, __lml_snapshot_Mml_V4_Mrow_150, __lml_snapshot_Mml_V4_Mrow_151, __lml_snapshot_Mml_V4_Mrow_152, __lml_snapshot_Mml_V4_Mrow_153, __lml_snapshot_Mml_V4_Mrow_154, __lml_snapshot_Mml_V4_Mrow_155, __lml_snapshot_Mml_V4_Mrow_156, __lml_snapshot_Mml_V4_Mrow_157, __lml_snapshot_Mml_V4_Mrow_158, __lml_snapshot_Mml_V4_Mrow_159, __lml_snapshot_Mml_V4_Mrow_160, __lml_snapshot_Mml_V4_Mrow_161, __lml_snapshot_Mml_V4_Mrow_162, __lml_snapshot_Mml_V4_Mrow_163, __lml_snapshot_Mml_V4_Mrow_164, __lml_snapshot_Mml_V4_Mrow_165, __lml_snapshot_Mml_V4_Mrow_166, __lml_snapshot_Mml_V4_Mrow_167, __lml_snapshot_Mml_V4_Mrow_168, __lml_snapshot_Mml_V4_Mrow_169, __lml_snapshot_Mml_V4_Mrow_170, __lml_snapshot_Mml_V4_Mrow_171, __lml_snapshot_Mml_V4_Mrow_172, __lml_snapshot_Mml_V4_Mrow_173, __lml_snapshot_Mml_V4_Mrow_174, __lml_snapshot_Mml_V4_Mrow_175, __lml_snapshot_Mml_V4_Mrow_176, __lml_snapshot_Mml_V4_Mrow_177, __lml_snapshot_Mml_V4_Mrow_178, __lml_snapshot_Mml_V4_Mrow_179, __lml_snapshot_Mml_V4_Mrow_180, __lml_snapshot_Mml_V4_Mrow_181, __lml_snapshot_Mml_V4_Mrow_182, __lml_snapshot_Mml_V4_Mrow_183, __lml_snapshot_Mml_V4_Mrow_184, __lml_snapshot_Mml_V4_Mrow_185, __lml_snapshot_Mml_V4_Mrow_186, __lml_snapshot_Mml_V4_Mrow_187, __lml_snapshot_Mml_V4_Mrow_188, __lml_snapshot_Mml_V4_Mrow_189, __lml_snapshot_Mml_V4_Mrow_190, __lml_snapshot_Mml_V4_Mrow_191, __lml_snapshot_Mml_V4_Mrow_192, __lml_snapshot_Mml_V4_Mrow_193, __lml_snapshot_Mml_V4_Mrow_194, __lml_snapshot_Mml_V4_Mrow_195, __lml_snapshot_Mml_V4_Mrow_196, __lml_snapshot_Mml_V4_Mrow_197, __lml_snapshot_Mml_V4_Mrow_198, __lml_snapshot_Mml_V4_Mrow_199, __lml_snapshot_Mml_V4_Mrow_200, __lml_snapshot_Mml_V4_Mrow_201, __lml_snapshot_Mml_V4_Mrow_202, __lml_snapshot_Mml_V4_Mrow_203, __lml_snapshot_Mml_V4_Mrow_204, __lml_snapshot_Mml_V4_Mrow_205, __lml_snapshot_Mml_V4_Mrow_206, __lml_snapshot_Mml_V4_Mrow_207, __lml_snapshot_Mml_V4_Mrow_208, __lml_snapshot_Mml_V4_Mrow_209, __lml_snapshot_Mml_V4_Mrow_210, __lml_snapshot_Mml_V4_Mrow_211];
+ const FIELDS: &[fn(&Mml_V4_Mrow, &mut Map<String, Value>) -> Result<(), serde_json::Error>] = &[__lml_snapshot_Mml_V4_Mrow_0, __lml_snapshot_Mml_V4_Mrow_1, __lml_snapshot_Mml_V4_Mrow_2, __lml_snapshot_Mml_V4_Mrow_3, __lml_snapshot_Mml_V4_Mrow_4, __lml_snapshot_Mml_V4_Mrow_5, __lml_snapshot_Mml_V4_Mrow_6, __lml_snapshot_Mml_V4_Mrow_7, __lml_snapshot_Mml_V4_Mrow_8, __lml_snapshot_Mml_V4_Mrow_9, __lml_snapshot_Mml_V4_Mrow_10, __lml_snapshot_Mml_V4_Mrow_11, __lml_snapshot_Mml_V4_Mrow_12, __lml_snapshot_Mml_V4_Mrow_13, __lml_snapshot_Mml_V4_Mrow_14, __lml_snapshot_Mml_V4_Mrow_15, __lml_snapshot_Mml_V4_Mrow_16, __lml_snapshot_Mml_V4_Mrow_17, __lml_snapshot_Mml_V4_Mrow_18, __lml_snapshot_Mml_V4_Mrow_19, __lml_snapshot_Mml_V4_Mrow_20, __lml_snapshot_Mml_V4_Mrow_21, __lml_snapshot_Mml_V4_Mrow_22, __lml_snapshot_Mml_V4_Mrow_23, __lml_snapshot_Mml_V4_Mrow_24, __lml_snapshot_Mml_V4_Mrow_25, __lml_snapshot_Mml_V4_Mrow_26, __lml_snapshot_Mml_V4_Mrow_27, __lml_snapshot_Mml_V4_Mrow_28, __lml_snapshot_Mml_V4_Mrow_29, __lml_snapshot_Mml_V4_Mrow_30, __lml_snapshot_Mml_V4_Mrow_31, __lml_snapshot_Mml_V4_Mrow_32, __lml_snapshot_Mml_V4_Mrow_33, __lml_snapshot_Mml_V4_Mrow_34, __lml_snapshot_Mml_V4_Mrow_35, __lml_snapshot_Mml_V4_Mrow_36, __lml_snapshot_Mml_V4_Mrow_37, __lml_snapshot_Mml_V4_Mrow_38, __lml_snapshot_Mml_V4_Mrow_39, __lml_snapshot_Mml_V4_Mrow_40, __lml_snapshot_Mml_V4_Mrow_41, __lml_snapshot_Mml_V4_Mrow_42, __lml_snapshot_Mml_V4_Mrow_43, __lml_snapshot_Mml_V4_Mrow_44, __lml_snapshot_Mml_V4_Mrow_45, __lml_snapshot_Mml_V4_Mrow_46, __lml_snapshot_Mml_V4_Mrow_47, __lml_snapshot_Mml_V4_Mrow_48, __lml_snapshot_Mml_V4_Mrow_49, __lml_snapshot_Mml_V4_Mrow_50, __lml_snapshot_Mml_V4_Mrow_51, __lml_snapshot_Mml_V4_Mrow_52, __lml_snapshot_Mml_V4_Mrow_53, __lml_snapshot_Mml_V4_Mrow_54, __lml_snapshot_Mml_V4_Mrow_55, __lml_snapshot_Mml_V4_Mrow_56, __lml_snapshot_Mml_V4_Mrow_57, __lml_snapshot_Mml_V4_Mrow_58, __lml_snapshot_Mml_V4_Mrow_59, __lml_snapshot_Mml_V4_Mrow_60, __lml_snapshot_Mml_V4_Mrow_61, __lml_snapshot_Mml_V4_Mrow_62, __lml_snapshot_Mml_V4_Mrow_63, __lml_snapshot_Mml_V4_Mrow_64, __lml_snapshot_Mml_V4_Mrow_65, __lml_snapshot_Mml_V4_Mrow_66, __lml_snapshot_Mml_V4_Mrow_67, __lml_snapshot_Mml_V4_Mrow_68, __lml_snapshot_Mml_V4_Mrow_69, __lml_snapshot_Mml_V4_Mrow_70, __lml_snapshot_Mml_V4_Mrow_71, __lml_snapshot_Mml_V4_Mrow_72, __lml_snapshot_Mml_V4_Mrow_73, __lml_snapshot_Mml_V4_Mrow_74, __lml_snapshot_Mml_V4_Mrow_75, __lml_snapshot_Mml_V4_Mrow_76, __lml_snapshot_Mml_V4_Mrow_77, __lml_snapshot_Mml_V4_Mrow_78, __lml_snapshot_Mml_V4_Mrow_79, __lml_snapshot_Mml_V4_Mrow_80, __lml_snapshot_Mml_V4_Mrow_81, __lml_snapshot_Mml_V4_Mrow_82, __lml_snapshot_Mml_V4_Mrow_83, __lml_snapshot_Mml_V4_Mrow_84, __lml_snapshot_Mml_V4_Mrow_85, __lml_snapshot_Mml_V4_Mrow_86, __lml_snapshot_Mml_V4_Mrow_87, __lml_snapshot_Mml_V4_Mrow_88, __lml_snapshot_Mml_V4_Mrow_89, __lml_snapshot_Mml_V4_Mrow_90, __lml_snapshot_Mml_V4_Mrow_91, __lml_snapshot_Mml_V4_Mrow_92, __lml_snapshot_Mml_V4_Mrow_93, __lml_snapshot_Mml_V4_Mrow_94, __lml_snapshot_Mml_V4_Mrow_95, __lml_snapshot_Mml_V4_Mrow_96, __lml_snapshot_Mml_V4_Mrow_97, __lml_snapshot_Mml_V4_Mrow_98, __lml_snapshot_Mml_V4_Mrow_99, __lml_snapshot_Mml_V4_Mrow_100, __lml_snapshot_Mml_V4_Mrow_101, __lml_snapshot_Mml_V4_Mrow_102, __lml_snapshot_Mml_V4_Mrow_103, __lml_snapshot_Mml_V4_Mrow_104, __lml_snapshot_Mml_V4_Mrow_105, __lml_snapshot_Mml_V4_Mrow_106, __lml_snapshot_Mml_V4_Mrow_107, __lml_snapshot_Mml_V4_Mrow_108, __lml_snapshot_Mml_V4_Mrow_109, __lml_snapshot_Mml_V4_Mrow_110, __lml_snapshot_Mml_V4_Mrow_111, __lml_snapshot_Mml_V4_Mrow_112, __lml_snapshot_Mml_V4_Mrow_113, __lml_snapshot_Mml_V4_Mrow_114, __lml_snapshot_Mml_V4_Mrow_115, __lml_snapshot_Mml_V4_Mrow_116, __lml_snapshot_Mml_V4_Mrow_117, __lml_snapshot_Mml_V4_Mrow_118, __lml_snapshot_Mml_V4_Mrow_119, __lml_snapshot_Mml_V4_Mrow_120, __lml_snapshot_Mml_V4_Mrow_121, __lml_snapshot_Mml_V4_Mrow_122, __lml_snapshot_Mml_V4_Mrow_123, __lml_snapshot_Mml_V4_Mrow_124, __lml_snapshot_Mml_V4_Mrow_125, __lml_snapshot_Mml_V4_Mrow_126, __lml_snapshot_Mml_V4_Mrow_127, __lml_snapshot_Mml_V4_Mrow_128, __lml_snapshot_Mml_V4_Mrow_129, __lml_snapshot_Mml_V4_Mrow_130, __lml_snapshot_Mml_V4_Mrow_131, __lml_snapshot_Mml_V4_Mrow_132, __lml_snapshot_Mml_V4_Mrow_133, __lml_snapshot_Mml_V4_Mrow_134, __lml_snapshot_Mml_V4_Mrow_135, __lml_snapshot_Mml_V4_Mrow_136, __lml_snapshot_Mml_V4_Mrow_137, __lml_snapshot_Mml_V4_Mrow_138, __lml_snapshot_Mml_V4_Mrow_139, __lml_snapshot_Mml_V4_Mrow_140, __lml_snapshot_Mml_V4_Mrow_141, __lml_snapshot_Mml_V4_Mrow_142, __lml_snapshot_Mml_V4_Mrow_143, __lml_snapshot_Mml_V4_Mrow_144, __lml_snapshot_Mml_V4_Mrow_145, __lml_snapshot_Mml_V4_Mrow_146, __lml_snapshot_Mml_V4_Mrow_147, __lml_snapshot_Mml_V4_Mrow_148, __lml_snapshot_Mml_V4_Mrow_149, __lml_snapshot_Mml_V4_Mrow_150, __lml_snapshot_Mml_V4_Mrow_151, __lml_snapshot_Mml_V4_Mrow_152, __lml_snapshot_Mml_V4_Mrow_153, __lml_snapshot_Mml_V4_Mrow_154, __lml_snapshot_Mml_V4_Mrow_155, __lml_snapshot_Mml_V4_Mrow_156, __lml_snapshot_Mml_V4_Mrow_157, __lml_snapshot_Mml_V4_Mrow_158, __lml_snapshot_Mml_V4_Mrow_159, __lml_snapshot_Mml_V4_Mrow_160, __lml_snapshot_Mml_V4_Mrow_161, __lml_snapshot_Mml_V4_Mrow_162, __lml_snapshot_Mml_V4_Mrow_163, __lml_snapshot_Mml_V4_Mrow_164, __lml_snapshot_Mml_V4_Mrow_165, __lml_snapshot_Mml_V4_Mrow_166, __lml_snapshot_Mml_V4_Mrow_167, __lml_snapshot_Mml_V4_Mrow_168, __lml_snapshot_Mml_V4_Mrow_169, __lml_snapshot_Mml_V4_Mrow_170, __lml_snapshot_Mml_V4_Mrow_171, __lml_snapshot_Mml_V4_Mrow_172, __lml_snapshot_Mml_V4_Mrow_173, __lml_snapshot_Mml_V4_Mrow_174, __lml_snapshot_Mml_V4_Mrow_175, __lml_snapshot_Mml_V4_Mrow_176, __lml_snapshot_Mml_V4_Mrow_177, __lml_snapshot_Mml_V4_Mrow_178, __lml_snapshot_Mml_V4_Mrow_179, __lml_snapshot_Mml_V4_Mrow_180, __lml_snapshot_Mml_V4_Mrow_181, __lml_snapshot_Mml_V4_Mrow_182, __lml_snapshot_Mml_V4_Mrow_183, __lml_snapshot_Mml_V4_Mrow_184, __lml_snapshot_Mml_V4_Mrow_185, __lml_snapshot_Mml_V4_Mrow_186, __lml_snapshot_Mml_V4_Mrow_187, __lml_snapshot_Mml_V4_Mrow_188, __lml_snapshot_Mml_V4_Mrow_189, __lml_snapshot_Mml_V4_Mrow_190, __lml_snapshot_Mml_V4_Mrow_191, __lml_snapshot_Mml_V4_Mrow_192, __lml_snapshot_Mml_V4_Mrow_193, __lml_snapshot_Mml_V4_Mrow_194, __lml_snapshot_Mml_V4_Mrow_195, __lml_snapshot_Mml_V4_Mrow_196, __lml_snapshot_Mml_V4_Mrow_197, __lml_snapshot_Mml_V4_Mrow_198, __lml_snapshot_Mml_V4_Mrow_199, __lml_snapshot_Mml_V4_Mrow_200, __lml_snapshot_Mml_V4_Mrow_201, __lml_snapshot_Mml_V4_Mrow_202, __lml_snapshot_Mml_V4_Mrow_203, __lml_snapshot_Mml_V4_Mrow_204, __lml_snapshot_Mml_V4_Mrow_205, __lml_snapshot_Mml_V4_Mrow_206, __lml_snapshot_Mml_V4_Mrow_207, __lml_snapshot_Mml_V4_Mrow_208, __lml_snapshot_Mml_V4_Mrow_209, __lml_snapshot_Mml_V4_Mrow_210, __lml_snapshot_Mml_V4_Mrow_211, __lml_snapshot_Mml_V4_Mrow_212];
  for field in FIELDS { field(self, &mut data)?; }
 match &self.__lml_content { Presence::Absent => {}, Presence::Null => { data.insert("__lml_content".into(), Value::Null); }, Presence::Value(value) => { data.insert("__lml_content".into(), serde_json::to_value(value)?); } }
 Ok(Value::Object(data)) } }
@@ -34685,6 +34695,11 @@ fn __lml_snapshot_Mml_V4_Mrow_210(model: &Mml_V4_Mrow, data: &mut Map<String, Va
 #[inline(never)]
 fn __lml_snapshot_Mml_V4_Mrow_211(model: &Mml_V4_Mrow, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
  match &model.other_attributes { Presence::Absent => {}, Presence::Null => { data.insert("other_attributes".into(), Value::Null); }, Presence::Value(value) => { data.insert("other_attributes".into(), serde_json::to_value(value)?); } }
+ Ok(())
+}
+#[inline(never)]
+fn __lml_snapshot_Mml_V4_Mrow_212(model: &Mml_V4_Mrow, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
+ match &model.mathvariant { Presence::Absent => {}, Presence::Null => { data.insert("mathvariant".into(), Value::Null); }, Presence::Value(value) => { data.insert("mathvariant".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 impl Snapshot for Mml_V4_Ms { fn snapshot(&self) -> Result<Value, serde_json::Error> { let mut data = Map::new();
