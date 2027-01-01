@@ -44271,6 +44271,10 @@ pub mathbackground: Presence<String>,
 pub mathsize: Presence<String>,
 #[cfg_attr(feature = "model-serde", serde(rename = "mathvariant", default, skip_serializing_if = "Presence::is_absent"))]
 pub mathvariant: Presence<String>,
+#[cfg_attr(feature = "model-serde", serde(rename = "lspace", default, skip_serializing_if = "Presence::is_absent"))]
+pub lspace: Presence<String>,
+#[cfg_attr(feature = "model-serde", serde(rename = "rspace", default, skip_serializing_if = "Presence::is_absent"))]
+pub rspace: Presence<String>,
 #[cfg_attr(feature = "model-serde", serde(rename = "mglyph_value", default, skip_serializing_if = "Presence::is_absent"))]
 pub mglyph_value: Presence<Vec<Box<Mml_V4_Mglyph>>>,
 #[cfg_attr(feature = "model-serde", serde(rename = "malignmark_value", default, skip_serializing_if = "Presence::is_absent"))]
@@ -44324,6 +44328,8 @@ mathcolor: Presence::Absent,
 mathbackground: Presence::Absent,
 mathsize: Presence::Absent,
 mathvariant: Presence::Absent,
+lspace: Presence::Absent,
+rspace: Presence::Absent,
 mglyph_value: Presence::Absent,
 malignmark_value: Presence::Absent,
 lang: Presence::Absent,
@@ -44357,7 +44363,7 @@ pub fn validate(&self)->Result<(),ValidationError>{self.validate_phase(true)}
 pub fn validate_shape(&self)->Result<(),ValidationError>{self.validate_phase(false)}
 fn validate_phase(&self, choices:bool)->Result<(),ValidationError>{
 type __LmlFieldCheck = fn(&Mml_V4_Mi, bool)->Result<(),ValidationError>;
-const __LML_FIELDS: &[__LmlFieldCheck] = &[Mml_V4_Mi::__lml_validate_field_5, Mml_V4_Mi::__lml_validate_field_6];
+const __LML_FIELDS: &[__LmlFieldCheck] = &[Mml_V4_Mi::__lml_validate_field_7, Mml_V4_Mi::__lml_validate_field_8];
 for field in __LML_FIELDS { field(self, choices)?; }
 if matches!(self.__lml_content,Presence::Null) { return Err(invalid("Mml::V4::Mi@mml_v4", "__lml_content", "invalid_ordered_content")); }
 if let Presence::Value(tokens)=&self.__lml_content { let mut seen=std::collections::BTreeSet::new(); for token in tokens { if let Some((member,index))=token.reference() { let count=match member {
@@ -44366,6 +44372,8 @@ if let Presence::Value(tokens)=&self.__lml_content { let mut seen=std::collectio
 "mathbackground" => match &self.mathbackground { Presence::Value(_)=>1, _=>0 },
 "mathsize" => match &self.mathsize { Presence::Value(_)=>1, _=>0 },
 "mathvariant" => match &self.mathvariant { Presence::Value(_)=>1, _=>0 },
+"lspace" => match &self.lspace { Presence::Value(_)=>1, _=>0 },
+"rspace" => match &self.rspace { Presence::Value(_)=>1, _=>0 },
 "mglyph_value" => match &self.mglyph_value { Presence::Value(v)=>v.len() as u64, _=>0 },
 "malignmark_value" => match &self.malignmark_value { Presence::Value(v)=>v.len() as u64, _=>0 },
 "lang" => match &self.lang { Presence::Value(_)=>1, _=>0 },
@@ -44391,11 +44399,11 @@ if let Presence::Value(tokens)=&self.__lml_content { let mut seen=std::collectio
 _ => return Err(invalid("Mml::V4::Mi@mml_v4", "__lml_content", "invalid_ordered_content")), }; if index>=count || !seen.insert((member,index)) { return Err(invalid("Mml::V4::Mi@mml_v4", "__lml_content", "invalid_ordered_content")); } } } }
 Ok(()) }
 #[inline(never)]
-fn __lml_validate_field_5(&self, choices:bool)->Result<(),ValidationError>{
+fn __lml_validate_field_7(&self, choices:bool)->Result<(),ValidationError>{
 if let Presence::Value(values)=&self.mglyph_value { for v in values { v.validate_phase(choices)?; } }
 Ok(()) }
 #[inline(never)]
-fn __lml_validate_field_6(&self, choices:bool)->Result<(),ValidationError>{
+fn __lml_validate_field_8(&self, choices:bool)->Result<(),ValidationError>{
 if let Presence::Value(values)=&self.malignmark_value { for v in values { v.validate_phase(choices)?; } }
 Ok(()) }
 }
@@ -56496,6 +56504,8 @@ pub intent: Presence<String>,
 pub arg: Presence<String>,
 #[cfg_attr(feature = "model-serde", serde(rename = "other_attributes", default, skip_serializing_if = "Presence::is_absent"))]
 pub other_attributes: Presence<NeutralHash>,
+#[cfg_attr(feature = "model-serde", serde(rename = "mathvariant", default, skip_serializing_if = "Presence::is_absent"))]
+pub mathvariant: Presence<String>,
 #[cfg_attr(feature = "model-serde", serde(default, skip_serializing_if = "Presence::is_absent"))]
 pub __lml_content: Presence<Vec<ContentToken>>,
 }
@@ -56712,6 +56722,7 @@ mathsize: Presence::Absent,
 intent: Presence::Absent,
 arg: Presence::Absent,
 other_attributes: Presence::Absent,
+mathvariant: Presence::Absent,
 __lml_content: Presence::Absent,
 } } }
 impl Mml_V4_Mrow {
@@ -57127,6 +57138,7 @@ if let Presence::Value(tokens)=&self.__lml_content { let mut seen=std::collectio
 "intent" => match &self.intent { Presence::Value(_)=>1, _=>0 },
 "arg" => match &self.arg { Presence::Value(_)=>1, _=>0 },
 "other_attributes" => match &self.other_attributes { Presence::Value(_)=>1, _=>0 },
+"mathvariant" => match &self.mathvariant { Presence::Value(_)=>1, _=>0 },
 _ => return Err(invalid("Mml::V4::Mrow@mml_v4", "__lml_content", "invalid_ordered_content")), }; if index>=count || !seen.insert((member,index)) { return Err(invalid("Mml::V4::Mrow@mml_v4", "__lml_content", "invalid_ordered_content")); } } } }
 Ok(()) }
 #[inline(never)]

@@ -30723,7 +30723,7 @@ fn __lml_snapshot_Mml_V3_Mglyph_14(model: &Mml_V3_Mglyph, data: &mut Map<String,
  Ok(())
 }
 impl Snapshot for Mml_V3_Mi { fn snapshot(&self) -> Result<Value, serde_json::Error> { let mut data = Map::new();
- const FIELDS: &[fn(&Mml_V3_Mi, &mut Map<String, Value>) -> Result<(), serde_json::Error>] = &[__lml_snapshot_Mml_V3_Mi_0, __lml_snapshot_Mml_V3_Mi_1, __lml_snapshot_Mml_V3_Mi_2, __lml_snapshot_Mml_V3_Mi_3, __lml_snapshot_Mml_V3_Mi_4, __lml_snapshot_Mml_V3_Mi_5, __lml_snapshot_Mml_V3_Mi_6, __lml_snapshot_Mml_V3_Mi_7, __lml_snapshot_Mml_V3_Mi_8, __lml_snapshot_Mml_V3_Mi_9, __lml_snapshot_Mml_V3_Mi_10, __lml_snapshot_Mml_V3_Mi_11, __lml_snapshot_Mml_V3_Mi_12, __lml_snapshot_Mml_V3_Mi_13, __lml_snapshot_Mml_V3_Mi_14, __lml_snapshot_Mml_V3_Mi_15, __lml_snapshot_Mml_V3_Mi_16, __lml_snapshot_Mml_V3_Mi_17, __lml_snapshot_Mml_V3_Mi_18, __lml_snapshot_Mml_V3_Mi_19, __lml_snapshot_Mml_V3_Mi_20, __lml_snapshot_Mml_V3_Mi_21, __lml_snapshot_Mml_V3_Mi_22, __lml_snapshot_Mml_V3_Mi_23, __lml_snapshot_Mml_V3_Mi_24, __lml_snapshot_Mml_V3_Mi_25, __lml_snapshot_Mml_V3_Mi_26, __lml_snapshot_Mml_V3_Mi_27, __lml_snapshot_Mml_V3_Mi_28, __lml_snapshot_Mml_V3_Mi_29];
+ const FIELDS: &[fn(&Mml_V3_Mi, &mut Map<String, Value>) -> Result<(), serde_json::Error>] = &[__lml_snapshot_Mml_V3_Mi_0, __lml_snapshot_Mml_V3_Mi_1, __lml_snapshot_Mml_V3_Mi_2, __lml_snapshot_Mml_V3_Mi_3, __lml_snapshot_Mml_V3_Mi_4, __lml_snapshot_Mml_V3_Mi_5, __lml_snapshot_Mml_V3_Mi_6, __lml_snapshot_Mml_V3_Mi_7, __lml_snapshot_Mml_V3_Mi_8, __lml_snapshot_Mml_V3_Mi_9, __lml_snapshot_Mml_V3_Mi_10, __lml_snapshot_Mml_V3_Mi_11, __lml_snapshot_Mml_V3_Mi_12, __lml_snapshot_Mml_V3_Mi_13, __lml_snapshot_Mml_V3_Mi_14, __lml_snapshot_Mml_V3_Mi_15, __lml_snapshot_Mml_V3_Mi_16, __lml_snapshot_Mml_V3_Mi_17, __lml_snapshot_Mml_V3_Mi_18, __lml_snapshot_Mml_V3_Mi_19, __lml_snapshot_Mml_V3_Mi_20, __lml_snapshot_Mml_V3_Mi_21, __lml_snapshot_Mml_V3_Mi_22, __lml_snapshot_Mml_V3_Mi_23, __lml_snapshot_Mml_V3_Mi_24, __lml_snapshot_Mml_V3_Mi_25, __lml_snapshot_Mml_V3_Mi_26, __lml_snapshot_Mml_V3_Mi_27, __lml_snapshot_Mml_V3_Mi_28, __lml_snapshot_Mml_V3_Mi_29, __lml_snapshot_Mml_V3_Mi_30, __lml_snapshot_Mml_V3_Mi_31];
  for field in FIELDS { field(self, &mut data)?; }
 match &self.__lml_content { Presence::Absent => {}, Presence::Null => { data.insert("__lml_content".into(), Value::Null); }, Presence::Value(value) => { data.insert("__lml_content".into(), serde_json::to_value(value)?); } }
 Ok(Value::Object(data)) } }
@@ -30754,126 +30754,136 @@ fn __lml_snapshot_Mml_V3_Mi_4(model: &Mml_V3_Mi, data: &mut Map<String, Value>) 
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_5(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.mglyph_value { Presence::Absent => {}, Presence::Null => { data.insert("mglyph_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("mglyph_value".into(), Snapshot::snapshot(value)?); } }
+ match &model.lspace { Presence::Absent => {}, Presence::Null => { data.insert("lspace".into(), Value::Null); }, Presence::Value(value) => { data.insert("lspace".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_6(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.malignmark_value { Presence::Absent => {}, Presence::Null => { data.insert("malignmark_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("malignmark_value".into(), Snapshot::snapshot(value)?); } }
+ match &model.rspace { Presence::Absent => {}, Presence::Null => { data.insert("rspace".into(), Value::Null); }, Presence::Value(value) => { data.insert("rspace".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_7(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.lang { Presence::Absent => {}, Presence::Null => { data.insert("lang".into(), Value::Null); }, Presence::Value(value) => { data.insert("lang".into(), serde_json::to_value(value)?); } }
+ match &model.mglyph_value { Presence::Absent => {}, Presence::Null => { data.insert("mglyph_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("mglyph_value".into(), Snapshot::snapshot(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_8(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.dir { Presence::Absent => {}, Presence::Null => { data.insert("dir".into(), Value::Null); }, Presence::Value(value) => { data.insert("dir".into(), serde_json::to_value(value)?); } }
+ match &model.malignmark_value { Presence::Absent => {}, Presence::Null => { data.insert("malignmark_value".into(), Value::Null); }, Presence::Value(value) => { data.insert("malignmark_value".into(), Snapshot::snapshot(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_9(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.id { Presence::Absent => {}, Presence::Null => { data.insert("id".into(), Value::Null); }, Presence::Value(value) => { data.insert("id".into(), serde_json::to_value(value)?); } }
+ match &model.lang { Presence::Absent => {}, Presence::Null => { data.insert("lang".into(), Value::Null); }, Presence::Value(value) => { data.insert("lang".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_10(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.xref { Presence::Absent => {}, Presence::Null => { data.insert("xref".into(), Value::Null); }, Presence::Value(value) => { data.insert("xref".into(), serde_json::to_value(value)?); } }
+ match &model.dir { Presence::Absent => {}, Presence::Null => { data.insert("dir".into(), Value::Null); }, Presence::Value(value) => { data.insert("dir".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_11(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.class_attr { Presence::Absent => {}, Presence::Null => { data.insert("class_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("class_attr".into(), serde_json::to_value(value)?); } }
+ match &model.id { Presence::Absent => {}, Presence::Null => { data.insert("id".into(), Value::Null); }, Presence::Value(value) => { data.insert("id".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_12(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.style_attr { Presence::Absent => {}, Presence::Null => { data.insert("style_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("style_attr".into(), serde_json::to_value(value)?); } }
+ match &model.xref { Presence::Absent => {}, Presence::Null => { data.insert("xref".into(), Value::Null); }, Presence::Value(value) => { data.insert("xref".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_13(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.href { Presence::Absent => {}, Presence::Null => { data.insert("href".into(), Value::Null); }, Presence::Value(value) => { data.insert("href".into(), serde_json::to_value(value)?); } }
+ match &model.class_attr { Presence::Absent => {}, Presence::Null => { data.insert("class_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("class_attr".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_14(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.autofocus { Presence::Absent => {}, Presence::Null => { data.insert("autofocus".into(), Value::Null); }, Presence::Value(value) => { data.insert("autofocus".into(), serde_json::to_value(value)?); } }
+ match &model.style_attr { Presence::Absent => {}, Presence::Null => { data.insert("style_attr".into(), Value::Null); }, Presence::Value(value) => { data.insert("style_attr".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_15(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.nonce { Presence::Absent => {}, Presence::Null => { data.insert("nonce".into(), Value::Null); }, Presence::Value(value) => { data.insert("nonce".into(), serde_json::to_value(value)?); } }
+ match &model.href { Presence::Absent => {}, Presence::Null => { data.insert("href".into(), Value::Null); }, Presence::Value(value) => { data.insert("href".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_16(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.tabindex { Presence::Absent => {}, Presence::Null => { data.insert("tabindex".into(), Value::Null); }, Presence::Value(value) => { data.insert("tabindex".into(), serde_json::to_value(value)?); } }
+ match &model.autofocus { Presence::Absent => {}, Presence::Null => { data.insert("autofocus".into(), Value::Null); }, Presence::Value(value) => { data.insert("autofocus".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_17(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_label { Presence::Absent => {}, Presence::Null => { data.insert("aria_label".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_label".into(), serde_json::to_value(value)?); } }
+ match &model.nonce { Presence::Absent => {}, Presence::Null => { data.insert("nonce".into(), Value::Null); }, Presence::Value(value) => { data.insert("nonce".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_18(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_describedby { Presence::Absent => {}, Presence::Null => { data.insert("aria_describedby".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_describedby".into(), serde_json::to_value(value)?); } }
+ match &model.tabindex { Presence::Absent => {}, Presence::Null => { data.insert("tabindex".into(), Value::Null); }, Presence::Value(value) => { data.insert("tabindex".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_19(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_description { Presence::Absent => {}, Presence::Null => { data.insert("aria_description".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_description".into(), serde_json::to_value(value)?); } }
+ match &model.aria_label { Presence::Absent => {}, Presence::Null => { data.insert("aria_label".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_label".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_20(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.aria_details { Presence::Absent => {}, Presence::Null => { data.insert("aria_details".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_details".into(), serde_json::to_value(value)?); } }
+ match &model.aria_describedby { Presence::Absent => {}, Presence::Null => { data.insert("aria_describedby".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_describedby".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_21(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.data_other { Presence::Absent => {}, Presence::Null => { data.insert("data_other".into(), Value::Null); }, Presence::Value(value) => { data.insert("data_other".into(), serde_json::to_value(value)?); } }
+ match &model.aria_description { Presence::Absent => {}, Presence::Null => { data.insert("aria_description".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_description".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_22(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.displaystyle { Presence::Absent => {}, Presence::Null => { data.insert("displaystyle".into(), Value::Null); }, Presence::Value(value) => { data.insert("displaystyle".into(), serde_json::to_value(value)?); } }
+ match &model.aria_details { Presence::Absent => {}, Presence::Null => { data.insert("aria_details".into(), Value::Null); }, Presence::Value(value) => { data.insert("aria_details".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_23(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.scriptlevel { Presence::Absent => {}, Presence::Null => { data.insert("scriptlevel".into(), Value::Null); }, Presence::Value(value) => { data.insert("scriptlevel".into(), serde_json::to_value(value)?); } }
+ match &model.data_other { Presence::Absent => {}, Presence::Null => { data.insert("data_other".into(), Value::Null); }, Presence::Value(value) => { data.insert("data_other".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_24(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.fontfamily { Presence::Absent => {}, Presence::Null => { data.insert("fontfamily".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontfamily".into(), serde_json::to_value(value)?); } }
+ match &model.displaystyle { Presence::Absent => {}, Presence::Null => { data.insert("displaystyle".into(), Value::Null); }, Presence::Value(value) => { data.insert("displaystyle".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_25(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.fontweight { Presence::Absent => {}, Presence::Null => { data.insert("fontweight".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontweight".into(), serde_json::to_value(value)?); } }
+ match &model.scriptlevel { Presence::Absent => {}, Presence::Null => { data.insert("scriptlevel".into(), Value::Null); }, Presence::Value(value) => { data.insert("scriptlevel".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_26(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.fontstyle { Presence::Absent => {}, Presence::Null => { data.insert("fontstyle".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontstyle".into(), serde_json::to_value(value)?); } }
+ match &model.fontfamily { Presence::Absent => {}, Presence::Null => { data.insert("fontfamily".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontfamily".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_27(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.fontsize { Presence::Absent => {}, Presence::Null => { data.insert("fontsize".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontsize".into(), serde_json::to_value(value)?); } }
+ match &model.fontweight { Presence::Absent => {}, Presence::Null => { data.insert("fontweight".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontweight".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_28(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
- match &model.color { Presence::Absent => {}, Presence::Null => { data.insert("color".into(), Value::Null); }, Presence::Value(value) => { data.insert("color".into(), serde_json::to_value(value)?); } }
+ match &model.fontstyle { Presence::Absent => {}, Presence::Null => { data.insert("fontstyle".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontstyle".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
 #[inline(never)]
 fn __lml_snapshot_Mml_V3_Mi_29(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
+ match &model.fontsize { Presence::Absent => {}, Presence::Null => { data.insert("fontsize".into(), Value::Null); }, Presence::Value(value) => { data.insert("fontsize".into(), serde_json::to_value(value)?); } }
+ Ok(())
+}
+#[inline(never)]
+fn __lml_snapshot_Mml_V3_Mi_30(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
+ match &model.color { Presence::Absent => {}, Presence::Null => { data.insert("color".into(), Value::Null); }, Presence::Value(value) => { data.insert("color".into(), serde_json::to_value(value)?); } }
+ Ok(())
+}
+#[inline(never)]
+fn __lml_snapshot_Mml_V3_Mi_31(model: &Mml_V3_Mi, data: &mut Map<String, Value>) -> Result<(), serde_json::Error> {
  match &model.background { Presence::Absent => {}, Presence::Null => { data.insert("background".into(), Value::Null); }, Presence::Value(value) => { data.insert("background".into(), serde_json::to_value(value)?); } }
  Ok(())
 }
