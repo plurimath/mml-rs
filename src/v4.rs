@@ -8,6 +8,11 @@ pub mod models;
 #[path = "generated_xml/v4/xml_codecs.rs"]
 pub mod xml_codecs;
 
+#[cfg(feature = "snapshots")]
+#[rustfmt::skip]
+#[path = "generated_snapshots/v4/snapshots.rs"]
+pub mod snapshots;
+
 pub use models::Mml_V4_Math as Math;
 
 /// Reads MathML 4 the way Ruby `Mml.parse` does; an unnamespaced `<math>`

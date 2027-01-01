@@ -1,5 +1,9 @@
 //! Typed MathML models generated from the Ruby MML source declarations.
 
+// The generated recursive MathML models exceed the default trait-resolution
+// depth when the PyO3 handle checks Send/Sync.
+#![recursion_limit = "1024"]
+
 pub const MODEL_MANIFEST: &[u8] = include_bytes!("../model/manifest.json");
 
 #[cfg(any(feature = "v3", feature = "v4"))]

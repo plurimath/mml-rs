@@ -6,7 +6,7 @@ edition = "2021"
 description = "Generated MathML v3 and v4 models and native XML codecs"
 license = "BSD-2-Clause"
 readme = "README.md"
-include = ["src/lib.rs", "src/ruby_xml.rs", "src/transport.rs", "src/ruby.rs", "src/python.rs", "src/v3.rs", "src/v4.rs", "src/generated_xml/*/models.rs", "src/generated_xml/*/xml_codecs.rs", "model/**", "tests/**", "README.md", "Cargo.toml"]
+include = ["src/lib.rs", "src/ruby_xml.rs", "src/transport.rs", "src/ruby.rs", "src/python.rs", "src/v3.rs", "src/v4.rs", "src/generated_xml/*/models.rs", "src/generated_xml/*/xml_codecs.rs", "src/generated_snapshots/*/snapshots.rs", "model/**", "tests/**", "README.md", "Cargo.toml"]
 
 [features]
 default = ["v3"]
@@ -16,8 +16,11 @@ model-serde = []
 # Magnus bindings for the MRI extension tier: `Mml::Native` carries the
 # transport queries and the parse-and-serialize round trips.
 ruby = ["dep:magnus"]
-# PyO3 bindings for the CPython extension (mml-python's native crate).
-python = ["dep:pyo3"]
+# The generated presence-aware snapshot impls (mml-native's C ABI crate and
+# the PyO3 extension tier). Not a default feature: the generated code is large.
+snapshots = []
+# PyO3 bindings for the CPython extension (mml-py's native crate).
+python = ["dep:pyo3", "snapshots"]
 python-extension = ["python", "pyo3/extension-module"]
 
 [dependencies.magnus]

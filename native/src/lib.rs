@@ -9,7 +9,11 @@ use std::{ffi::{c_char, CString}, panic::{catch_unwind, AssertUnwindSafe}};
 compile_error!("Build one MathML version per native library.");
 
 use lutaml_rs::contracts;
-use snapshots::Snapshot;
+
+#[cfg(feature = "v3")]
+use mml_rs::v3::snapshots::Snapshot;
+#[cfg(feature = "v4")]
+use mml_rs::v4::snapshots::Snapshot;
 
 #[cfg(feature = "v3")]
 use mml_rs::v3::models;
@@ -21,9 +25,6 @@ use mml_rs::v3::{from_xml as read_math, to_xml as write_math};
 use mml_rs::v3::xml_codecs::{read_Mml_V3_Mi_xml as read_mi, write_Mml_V3_Mi_xml as write_mi};
 #[cfg(feature = "v3")]
 use models::{Mml_V3_Math as Math, Mml_V3_Mi as Mi};
-#[cfg(feature = "v3")]
-#[path = "generated/v3/snapshots.rs"]
-mod snapshots;
 
 #[cfg(feature = "v4")]
 use mml_rs::v4::models;
@@ -35,9 +36,6 @@ use mml_rs::v4::{from_xml as read_math, to_xml as write_math};
 use mml_rs::v4::xml_codecs::{read_Mml_V4_Mi_xml as read_mi, write_Mml_V4_Mi_xml as write_mi};
 #[cfg(feature = "v4")]
 use models::{Mml_V4_Math as Math, Mml_V4_Mi as Mi};
-#[cfg(feature = "v4")]
-#[path = "generated/v4/snapshots.rs"]
-mod snapshots;
 
 enum Model { Math(Math), Mi(Mi) }
 struct Handle { model: Model }
