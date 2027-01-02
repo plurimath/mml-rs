@@ -14,8 +14,11 @@ v3 = []
 v4 = []
 model-serde = []
 # Magnus bindings for the MRI extension tier: `Mml::Native` carries the
-# transport queries and the parse-and-serialize round trips.
-ruby = ["dep:magnus"]
+# transport queries and the parse-and-serialize round trips. rb-sys is also
+# enabled directly so the compiled stable-API fallback is available on Ruby
+# versions that rb-sys has no Rust stable-API implementation for yet
+# (Ruby 4.1); magnus declares rb-sys with default-features = false.
+ruby = ["dep:magnus", "dep:rb-sys"]
 # The generated presence-aware snapshot impls (mml-native's C ABI crate and
 # the PyO3 extension tier). Not a default feature: the generated code is large.
 snapshots = []
@@ -26,6 +29,11 @@ python-extension = ["python", "pyo3/extension-module"]
 [dependencies.magnus]
 version = "0.9.5"
 optional = true
+
+[dependencies.rb-sys]
+version = "0.9"
+optional = true
+features = ["stable-api-compiled-fallback"]
 
 [dependencies.pyo3]
 version = "0.29"
